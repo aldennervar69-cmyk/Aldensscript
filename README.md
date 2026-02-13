@@ -1,0 +1,2 @@
+# Aldensscript
+loadstring(game:HttpGet(“https://raw.githubusercontent.com/LuaCrack/Min/refs/heads/main/MinXt2Eng”))()Game Server Hosting
